@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Detail - Mobile Project Management</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { height: 100%; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    .grid-card {
+      background:
+      radial-gradient(circle at 1px 1px, rgba(255,255,255,0.12) 1px, transparent 0) 0 0/24px 24px,
+      linear-gradient(180deg, rgba(2,6,23,0.06), rgba(2,6,23,0.06));
+    }
+    .notch {
+      width: 120px;
+      height: 32px;
+      border-radius: 24px;
+      background: #0B0B0B;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.06);
+    }
+  </style>
+</head>
+<body class="antialiased text-neutral-900 bg-neutral-50">
+  <main class="max-w-7xl sm:px-6 lg:px-8 mr-auto ml-auto pt-10 pr-4 pb-10 pl-4 h-full">
+    <section class="flex flex-col items-center gap-6 md:flex-row md:justify-center h-full">
+      <!-- Phone 2 - Task Detail -->
+      <div class="relative w-[320px] md:w-[360px] h-[720px] rounded-[42px] bg-white shadow-2xl ring-1 ring-black/5 overflow-hidden">
+        <!-- Status / Notch -->
+        <div class="relative h-12">
+          <div class="absolute left-1/2 -translate-x-1/2 top-2 notch"></div>
+          <div class="px-4 pt-2 flex items-center justify-between text-xs text-neutral-600">
+            <span class="">9:41</span>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wifi" class="lucide lucide-wifi w-4 h-4"><path d="M12 20h.01"></path><path d="M2 8.82a15 15 0 0 1 20 0"></path><path d="M5 12.859a10 10 0 0 1 14 0"></path><path d="M8.5 16.429a5 5 0 0 1 7 0"></path></svg>
+              <i data-lucide="cellular" class="w-4 h-4"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="battery" class="lucide lucide-battery w-4 h-4"><path d="M 22 14 L 22 10"></path><rect x="2" y="6" width="16" height="12" rx="2"></rect></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="px-4 pb-8 space-y-4 overflow-y-auto h-[calc(100%-40px)]">
+          <div class="flex items-center justify-between">
+            <button class="p-2 rounded-full bg-neutral-100" onclick="window.location.href='dashboard.html'">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left w-5 h-5"><path d="m15 18-6-6 6-6"></path></svg>
+            </button>
+            <p class="text-[17px] tracking-tight font-medium">Your Task</p>
+            <button class="p-2 rounded-full bg-neutral-100">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="more-horizontal" class="lucide lucide-more-horizontal w-5 h-5"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
+            </button>
+          </div>
+
+          <!-- Task Header Card -->
+          <div class="grid-card bg-emerald-600/20 border-emerald-700/20 border rounded-2xl pt-4 pr-4 pb-4 pl-4">
+            <div class="flex items-start justify-between">
+              <div class="">
+                <p class="text-[22px] tracking-tight font-semibold">Website Revamp</p>
+                <p class="text-[13px] text-neutral-600 mt-1">Complete redesign and optimization of company website with modern UI/UX principles and improved performance.</p>
+                <div class="mt-3 flex items-center gap-2 text-[12px] text-neutral-600">
+                  <span class="inline-flex items-center gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" data-lucide="badge-check" class="lucide lucide-badge-check w-3.5 h-3.5"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg> Created by
+                  </span>
+                  <span class="font-medium text-neutral-900">Avery Kim</span>
+                  <span class="text-neutral-500">•</span>
+                  <span class="inline-flex items-center gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar" class="lucide lucide-calendar w-3.5 h-3.5"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg> Due Aug 6
+                  </span>
+                </div>
+                <div class="mt-3">
+                  <div class="flex items-center justify-between text-[12px] text-neutral-600 mb-2">
+                    <span class="">Progress: 75%</span>
+                    <span class="">3 of 4 milestones</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-neutral-100">
+                    <div class="h-2 rounded-full bg-emerald-400 w-3/4"></div>
+                  </div>
+                </div>
+                <div class="mt-3 flex items-center gap-2">
+                  <span class="px-2 py-1 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-medium">On Track</span>
+                  <span class="px-2 py-1 rounded-full bg-neutral-100 text-neutral-700 text-[11px] font-medium">High Priority</span>
+                </div>
+              </div>
+              <button class="p-2 rounded-full bg-neutral-900 text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="edit-3" class="lucide lucide-edit-3 w-4 h-4"><path d="M13 21h8"></path><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Meta -->
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl border border-neutral-200 p-4">
+              <p class="text-[12px] text-neutral-500">Deadline</p>
+              <p class="text-[16px] tracking-tight font-medium mt-1">6 August</p>
+            </div>
+            <div class="rounded-2xl border border-neutral-200 p-4">
+              <p class="text-[12px] text-neutral-500">People</p>
+              <div class="mt-1 flex -space-x-2">
+                <img class="h-7 w-7 rounded-full border border-white object-cover" src="https://hoirqrkdgbmvpwutwuwj-all.supabase.co/storage/v1/object/public/assets/assets/12b2cab4-2259-4eec-8be7-82f77140ba1a_320w.jpg" alt="">
+                <img class="h-7 w-7 rounded-full border border-white object-cover" src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/a2e69511-114c-4d65-a0ef-dbc7f0997028_320w.jpg" alt="">
+                <img class="h-7 w-7 rounded-full border border-white object-cover" src="https://hoirqrkdgbmvpwutwuwj-all.supabase.co/storage/v1/object/public/assets/assets/202914e3-8b47-46de-95d5-7de1f0a0aa79_320w.jpg" alt="" style="">
+              </div>
+            </div>
+          </div>
+
+          <!-- Goals -->
+          <div class="rounded-2xl border border-neutral-200 p-4">
+            <div class="flex items-center justify-between">
+              <p class="tracking-tight font-medium">Goals</p>
+              <span class="text-[12px] bg-neutral-100 px-2 py-1 rounded-full">High</span>
+            </div>
+
+            <div class="mt-3 space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="h-6 w-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4"><path d="M20 6 9 17l-5-5"></path></svg>
+                  </span>
+                  <p class="text-[14px]">Design system</p>
+                </div>
+                <span class="text-[12px] px-2 py-1 rounded-full bg-neutral-100">High</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="h-6 w-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4"><path d="M20 6 9 17l-5-5"></path></svg>
+                  </span>
+                  <p class="text-[14px]">Landing page</p>
+                </div>
+                <span class="text-[12px] px-2 py-1 rounded-full bg-neutral-100">High</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="h-6 w-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4"><path d="M20 6 9 17l-5-5"></path></svg>
+                  </span>
+                  <p class="text-[14px]">Pricing module</p>
+                </div>
+                <span class="text-[12px] px-2 py-1 rounded-full bg-neutral-100">Low</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat placeholder -->
+          <div class="rounded-2xl border border-neutral-200 p-4">
+            <div class="flex items-center justify-between">
+              <p class="tracking-tight font-medium">Chat</p>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-circle" class="lucide lucide-message-circle w-5 h-5 text-neutral-500"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>
+            </div>
+            <p class="text-[13px] text-neutral-600 mt-2">Keep discussions focused on outcomes and attach decisions here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
